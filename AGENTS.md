@@ -125,8 +125,8 @@ Use the bundled Maven wrapper (`./mvnw`), never a repo-root `mvn`.
 - **Epsilon** 2.8.0 — EVL validation (`hu.blackbelt.epsilon:epsilon-runtime-execution`, `epsilon-runtime-osgi`)
 - **MWE2** — orchestrates the code generation pipeline (`hu.blackbelt.judo:judo-genmodel-generator` supplies the JUDO-specific generators)
 - **OSGi** 7.0.0 — module system for both Eclipse and standalone deployment; `hu.blackbelt.osgi.utils:osgi-api` for bundle tracking
-- **JUnit Jupiter** 5.9.1, **Pax Exam** 4.13.5 + **Apache Karaf** 4.4.7, **JaCoCo** 0.8.12, **SonarQube** (develop branch only)
-- **Lombok** 1.18.34 — non-Eclipse modules only; Tycho does not support Lombok annotation processing
+- **JUnit Jupiter** 5.9.1, **Pax Exam** 4.13.5 + **Apache Karaf** 4.4.7, **JaCoCo** 0.8.16, **SonarQube** (develop branch only)
+- **Lombok** 1.18.48 — non-Eclipse modules only; Tycho does not support Lombok annotation processing
 
 ## Architecture pointers
 

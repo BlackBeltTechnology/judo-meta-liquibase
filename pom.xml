@@ -107,7 +107,7 @@
 		<additionalTestArguments />
 
 		<!-- Zeta Validation Framework -->
-		<judo-zeta-version>1.0.0.20261229_220337_97429e7e_develop</judo-zeta-version>
+		<judo-zeta-version>1.0.0.20261229_235228_bff95709_develop</judo-zeta-version>
 
 		<!-- Code Quality-->
 		<sonar-maven-plugin-version>3.9.1.2184</sonar-maven-plugin-version>
